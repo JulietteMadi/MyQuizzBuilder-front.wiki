@@ -6,6 +6,7 @@ Le projet répond à un besoin pédagogique de l'association **Inclubox**. C'est
 
 Le but du projet est de créer une plateforme qui permettra à un administrateur de Inclubox de générer un quizz sur-mesure, en rédigeant lui-même les questions, leurs réponses, les thèmes et les fiches pratiques associées. Les utilisateurs finaux pourront accéder à ce quizz depuis le site Inclubox (page quizz de sensibilisation). 
 Le quizz est une suite de questions, avec des réponses type choix multiples. 
+
 Une fois le questionnaire fini, les utilisateurs atterrissent sur une page  qui contient : 
 * Leurs résultats
 * Une suggestions de fiches pratiques associées au thème sur lequel elles ont eu le plus de mauvaises réponses.
