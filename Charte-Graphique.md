@@ -1,11 +1,11 @@
 ## Font
-Police de titre : Alkatra
-Police de texte : Nunito
+* Police de titre : Alkatra
+* Police de texte : Nunito
 
 ## Couleurs
-Bleu principal : #0033A1
-Rouge secondaire : #EA5C5E
-Sombre générale : #48485A
+* Bleu principal : #0033A1
+* Rouge secondaire : #EA5C5E
+* Sombre générale : #48485A
 
 ## Logo
 Alkatra extra bold : 
