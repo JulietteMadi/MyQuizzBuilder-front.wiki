@@ -23,13 +23,13 @@ password | String | Required, 7 to 50 characters, must contain at least one caps
 Name | Type | Constrains
 -- | -- | --
 Name | String | Required, 5 to 255 characters
-Topics | Topic | Required, 5 to 50 objects
+Guide | Guide | Required, 5 to 50 objects
 
 </div></b><!--EndFragment-->
 </body>
 </html>
 
-## Topic Type
+## Guide Type
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-8da9dbcc-7fff-1428-eb18-082825123232"><div dir="ltr" style="margin-left:0pt;" align="left">
