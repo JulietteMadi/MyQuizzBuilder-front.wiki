@@ -85,7 +85,7 @@ answerDescription | String | Required, 20 to 1000 characters
 Name | Type | Constrains
 -- | -- | --
 name | String | Required, 1 to 255 characters
-valid | Boolean | Required
+valid | Boolean | Among the 4 questions, 1 to 4 true
 
 </div></b><!--EndFragment-->
 </body>
