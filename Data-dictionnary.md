@@ -22,8 +22,8 @@ password | String | Required, 7 to 50 characters, must contain at least one caps
 
 Name | Type | Constrains
 -- | -- | --
-Name | String | Required, 5 to 100 characters
-Topics | Topic | Required, 5 to 100 objects
+Name | String | Required, 5 to 255 characters
+Topics | Topic | Required, 5 to 50 objects
 
 </div></b><!--EndFragment-->
 </body>
@@ -37,7 +37,7 @@ Topics | Topic | Required, 5 to 100 objects
 Name | Type | Constrains
 -- | -- | --
 url | String | Required, 1 to 255 characters, must be url
-name | String | Required, 5 to 100 objects
+name | String | Required, 5 to 255 chars
 image | file | Required, less than 1mo
 
 </div></b><!--EndFragment-->
@@ -55,7 +55,7 @@ Name | Type | Constrains
 -- | -- | --
 name | String | Required, 1 to 255 characters
 image | file | Required, less than 1mo
-question | Question | Required, 5 to 100 questions
+question | Question | Required, 5 to 50 questions
 
 </div></b><!--EndFragment-->
 </body>
@@ -71,7 +71,7 @@ Name | Type | Constrains
 name | String | Required, 1 to 255 characters
 topic | Topic | Required, 1 topic
 answer | Answer | Required, 4 answers
-answerDescription | String | Required, 50 to 1000 characters
+answerDescription | String | Required, 20 to 1000 characters
 
 </div></b><!--EndFragment-->
 </body>
