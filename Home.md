@@ -1,6 +1,9 @@
 # Bienvenue sur MyQuizzBuilder !
 Il s'agit d'une application qui permet de créer des quizz, ou chaque question est associée à un thème. Les utilisateurs des quizz répondent à toutes les questions et à la fin du quizz, voient sur quelle thématique ils ont eu le moins de bonne réponse.
 
+## Demo du projet
+Rendez-vous sur [>> ce lien <<](https://juliettemadi.github.io/MyQuizzBuilder/) pour avoir une démo du projet !
+
 ## Contexte du projet
 Le projet répond à un besoin pédagogique de l'association **Inclubox**. C'est une plateforme de sensibilisation à l'inclusivité à destination des entreprises (RH, RSE notamment). Elle met à disposition de nombreuses fiches pratiques qui proposent des solutions pour valoriser l’inclusivité au sein d’une entreprise (ex : rédiger une bonne offre d’emploi, formations en interne, mener des entretiens d’embauche, …)
 
