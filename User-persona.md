@@ -1,5 +1,5 @@
 # Users actuels
-## Administrateur
+## Administrateur : chargé de partenariat, responsable développement commercial
 ### Description: 
 C'est un responsable de Inclubox. Son utilisation de l'appli : Création et gestion de quizz sur-mesure avec des questions à thématiques, publication de ces quizz, associer les quizz à des fiches pratiques en fonction des réponses des candidats. 
 ### Droits : 
@@ -19,7 +19,7 @@ C'est un responsable de Inclubox. Son utilisation de l'appli : Création et gest
 * Manque de connaissance sur les outils informatiques pour créer une solution personnalisée
 * Non-reconnaissance des utilisateurs finaux sur les bénéfices de l'inclusion
 
-## Utilisateurs finaux
+## Utilisateurs finaux : Responsable RH, responsable RSE ou chef d'entreprise
 ###Description
 Ce sont des personnes des équipes RH, RSE ou direction d'une entreprise, qui cherchent à en savoir plus sur les enjeux d'inclusion dans une entreprise. Elles vont répondre aux questions des quizz, recevoir le score final et les fiches pratiques associées. 
 ### Droits : 
