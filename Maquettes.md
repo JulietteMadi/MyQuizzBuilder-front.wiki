@@ -30,6 +30,8 @@ Principales :
 * Arsenic : #3B444B, rgb (59, 68, 75)
 
 Secondaires :
+* Bayern blue : #0066B2, rgb(0, 102, 178)
+* Coral : #F88379, rgb(248, 131, 121)
 * Black coral : #54626F, rgb(84, 98, 111)
 
 ## Logo
