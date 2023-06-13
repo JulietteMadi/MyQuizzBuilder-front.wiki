@@ -25,9 +25,12 @@ Titres :
 
 ### Couleurs
 Principales :
-* Bleu primaire: #0033A1
-* Rouge primaire: #EA5C5E
-* Sombre générale : #48485A
+* Smalt: #003399, rgb(0, 51, 153)
+* Nacarat: #EA5C5E, rgb(234, 92, 94)
+* Arsenic : #3B444B, rgb (59, 68, 75)
+
+Secondaires :
+* Black coral : #54626F, rgb(84, 98, 111)
 
 ## Logo
 Alkatra extra bold : 
