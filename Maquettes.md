@@ -11,9 +11,16 @@ Avant de commencer à proposer les premières maquettes, il est essentiel de dé
 
 La charte graphique de MyQuizzBuilder sera implémentée sur l'application en s'appuyant sur **Google Font**, une bibliothèque en ligne de polices de caractères (fonts) gratuite, et sur **bootstrap**, un framework de développement front gratuit, open source et orienté mobile-first pour la création de sites Web et d'applications Web.
 
-## Font
-* Police de titre : Alkatra
-* Police de texte : Nunito
+## Charte graphique MyQuizzBuilder
+### Font, police de caractère
+Corps : 
+* Nunito light (300)
+* Nunito Medium (500)
+* Nunito bold (700)
+Titres : 
+* Alkatra medium (500)
+* Alkatra bold (700)
+
 
 ## Couleurs
 * Bleu principal : #0033A1
