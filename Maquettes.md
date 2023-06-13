@@ -7,7 +7,9 @@ Une maquette permet de décrire avec précision l'interface utilisateur d'un pro
 Le client doit valider chaque étape avant que l'équipe de développeurs ne passe à la suivante.
 
 # Charte graphique
-Avant de commencer à proposer les premières maquettes, il est essentiel de définir la charte graphique de l'application. Elle sera implémentée lors de l'étape "Maquettage" de nos différentes mockup.
+Avant de commencer à proposer les premières maquettes, il est essentiel de définir la charte graphique de l'application. Elle sera implémentée lors de l'étape "Maquettage" de nos différentes mockup. **La charte graphique d'une entité définit l'ensemble des éléments visuels et graphiques utilisés pour la représenter**. Elle établit des consignes et normes visuelles à suivre sur des éléments tels que les couleurs, la typographie, le logo, la mise en page, les images ... Elle permet ainsi de garantir **la cohérence visuelle de l'entité sur tous ses supports** de communication.
+
+La charte graphique de MyQuizzBuilder sera implémentée sur l'application en s'appuyant sur Google Font, une bibliothèque en ligne de polices de caractères (fonts) gratuite, et sur bootstrap, un framework de développement front gratuit, open source et orienté mobile-first pour la création de sites Web et d'applications Web.
 
 ## Font
 * Police de titre : Alkatra
