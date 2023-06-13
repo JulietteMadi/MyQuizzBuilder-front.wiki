@@ -17,14 +17,16 @@ Corps :
 * Nunito light (300)
 * Nunito Medium (500)
 * Nunito bold (700)
+
 Titres : 
 * Alkatra medium (500)
 * Alkatra bold (700)
 
 
-## Couleurs
-* Bleu principal : #0033A1
-* Rouge secondaire : #EA5C5E
+### Couleurs
+Principales :
+* Bleu primaire: #0033A1
+* Rouge primaire: #EA5C5E
 * Sombre générale : #48485A
 
 ## Logo
