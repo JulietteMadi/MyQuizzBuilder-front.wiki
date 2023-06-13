@@ -38,6 +38,15 @@ Secondaires :
 Alkatra extra bold : 
 **MyQuizzBuilder**
 
-## Maquettes graphiques
+# Maquettes
+## Zoning
+Les principales zones de notre future interface sont définies (ex : le menu, une introduction, les produits, le pied de page). Ce zoning est formalisé grâce à un schéma, qui affichera que des blocs pleins associés à des noms parlants. Cette étape permet de montrer la zone où nos éléments se trouveront à l'écran, elle doit se faire de façon distincte pour les écrans mobiles et les écrans d'ordinateurs. 
+
+## Wireframes
+Cette étape se met en place uniquement une fois que le client a validé le zoning. En s'appuyant sur le zoning, nous affichons précisément chaque éléments présents dans les différents blocs de notre schéma. A cette étape, il n'est pas demandé d'implémenter la charte graphique. Par exemple, le bloc principal "Footer" sera remplacé par l'élément qu'il contient : liste des pages, logo, RGPD, etc
+[Lien vers mes wireframes](https://www.figma.com/file/4V0s5OEMXCFwWiz6YIgXre/QuizzMaker?type=design&node-id=204-16&t=xJxzpAACHXBKHnMO-0)
+
+## Maquettes
+Une fois les wireframes validées par le client, les équipes développeurs peuvent proposer des maquettes statiques, qui implémentent tout simplement la charte graphique à l'étape de Wireframe. Cela permet notamment de voir si les développeurs ont bien compris la charte graphique, et les clients peuvent se projeter sur leur futur application de façon plus tagible.
 [Lien vers mes maquettes](https://www.figma.com/file/4V0s5OEMXCFwWiz6YIgXre/QuizzMaker?type=design&node-id=0-1)
 
