@@ -20,7 +20,7 @@ C'est un responsable de Inclubox. Son utilisation de l'appli : Création et gest
 * Non-reconnaissance des utilisateurs finaux sur les bénéfices de l'inclusion
 
 ## Utilisateurs finaux : Responsable RH, responsable RSE ou chef d'entreprise
-###Description
+### Description
 Ce sont des personnes des équipes RH, RSE ou direction d'une entreprise, qui cherchent à en savoir plus sur les enjeux d'inclusion dans une entreprise. Elles vont répondre aux questions des quizz, recevoir le score final et les fiches pratiques associées. 
 ### Droits : 
 * Pas de droit de connexion à l’espace de gestion des questionnaires
