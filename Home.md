@@ -5,6 +5,7 @@ Cette application est une commande de Incluboss, une association qui expériment
 Incluboss met en relation des entreprises en difficultés de recrutements sur certains postes avec des personnes très éloignées de l'emploi mais motivées et prêtes à se former. L'objectif est de trouver des **solutions de recrutement innovantes** pour ces entreprises en activant 2 leviers : 
 * La sensibilisation au recrutement de profils éloignés de l'emploi 
 * L'accompagnant grâce à des fiches pratiques rédigés par Incluboss
+
 **Pour sensibiliser les entreprises, Incluboss a besoin de générer des quiz ludiques, et en fonction des réponses de l'utilisateur ce dernier doit à l'issu de son quiz voir des fiches pratiques adaptés à ses réponses.**
 
 ## Solution technique : MyQuizzBuilder
